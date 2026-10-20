@@ -1,20 +1,23 @@
 ## Maintainer: khanhas <xuankhanh963@gmail.com>, itsmeow <itsmeow@itsmeow.dev>
 pkgname=spicetify-cli
-pkgver=2.42.0
+pkgver=2.45.3
 pkgrel=1
 pkgdesc='Command-line tool to customize Spotify client'
 arch=('x86_64' 'i686')
 url='https://github.com/spicetify/cli'
 license=('LGPL-2.1-only')
-makedepends=('go')
+makedepends=('go' 'pnpm')
 depends=('glibc' 'bash')
 optdepends=('xdg-utils: Allows for opening directories in default file manager')
-source=("cli-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz")
-sha256sums=('ff5a3f5146a3e316178487154efe0bdc7ef5abbd95274d3fc59ec21d03df4fc4')
+source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz")
+sha256sums=('f9620d6fdc1fabed82912b2e77042b14896b53de19a2a73d7565ebfd13082bfd')
 
+prepare() {
+  mv "cli-${pkgver}" "${pkgname}-${pkgver}"
+}
 
 build() {
-  cd "cli-${pkgver}"
+  cd "${pkgname}-${pkgver}"
   export GO111MODULE="auto"
   export GOPATH="${srcdir}"
   export CGO_CPPFLAGS="${CPPFLAGS}"
@@ -23,15 +26,20 @@ build() {
   export CGO_LDFLAGS="${LDFLAGS}"
   export GOFLAGS="-buildmode=pie -trimpath -ldflags=-linkmode=external -mod=readonly -modcacherw"
   go build -ldflags="-X 'main.version=${pkgver}'" -o spicetify
+  
+  pnpm install --frozen-lockfile
+  pnpm build:wrapper
 }
 
 check() {
-  cd "cli-${pkgver}"
+  cd "${pkgname}-${pkgver}"
   test "v$(./spicetify -v)" = "v${pkgver}" || exit 1
+  
+  pnpm check:wrapper
 }
 
 package() {
-  cd "cli-${pkgver}"
+  cd "${pkgname}-${pkgver}"
   
   # install everything to /opt
   install -Dm755 ./spicetify "${pkgdir}/opt/${pkgname}/spicetify"

@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 
 echo "# aur link of packages that i am tracking..." >currently_tracking.md
 

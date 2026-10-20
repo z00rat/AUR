@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 msg2 "number of inputed args is $#"
 pwd=$(pwd)
 #let i=0

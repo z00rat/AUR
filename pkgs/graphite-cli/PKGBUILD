@@ -2,7 +2,7 @@
 
 _npmname=graphite-cli
 pkgname=$_npmname
-pkgver=1.6.8
+pkgver=1.8.6
 pkgrel=1
 
 pkgdesc="Graphite helps you create smaller pull requests, stay unblocked, and ship faster."
@@ -19,7 +19,7 @@ changelog="changelog.md"
 
 source=("https://registry.npmjs.org/@withgraphite/${_npmname}/-/${_npmname}-${pkgver}.tgz")
 noextract=("${_npmname}-${pkgver}.tgz")
-b2sums=('91efd6d63a952d82b279b684ff7a4dcb12a90d1bc62040d8fe2e9358a9c2720031af8dbd0cc49af515aede60780e9eaae0d0f4fe0f47f5a36e01b5429480cdc1')
+b2sums=('f1c8c840667796c93c9f0cc40d735e6947edf38c1d9b0a423b2e5a6dc445d56bcb3b6f3cadd731a3df1701d88ccdd337c4446cc1f272f3eef6c357e20b0f7e4d')
 
 # Document: https://wiki.archlinux.org/title/Node.js_package_guidelines
 package() {
@@ -71,5 +71,4 @@ package() {
 	install -Dm 644 "$srcdir/bash-gt-completions" "$pkgdir/usr/share/bash-completion/completions/gt"
 	install -Dm 644 "$srcdir/zsh-graphite-completions" "$pkgdir/usr/share/zsh/site-functions/_graphite"
 	install -Dm 644 "$srcdir/zsh-gt-completions" "$pkgdir/usr/share/zsh/site-functions/_gt"
-	install -Dm 644 "$pkgdir/usr/lib/node_modules/@withgraphite/graphite-cli/gt.fish" "$pkgdir/usr/share/fish/completions/gt.fish"
 }

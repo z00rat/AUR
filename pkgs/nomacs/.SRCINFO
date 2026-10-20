@@ -1,6 +1,6 @@
 pkgbase = nomacs
 	pkgdesc = A Qt image viewer
-	pkgver = 3.21.1
+	pkgver = 3.23.3
 	pkgrel = 1
 	epoch = 1
 	url = https://github.com/nomacs/nomacs
@@ -8,21 +8,26 @@ pkgbase = nomacs
 	license = GPL-3.0-only
 	makedepends = cmake
 	makedepends = git
-	makedepends = git-lfs
-	makedepends = qt6-tools
+	makedepends = gtest
+	makedepends = ninja
 	makedepends = python
+	makedepends = qt6-tools
+	makedepends = vulkan-headers
 	depends = exiv2
-	depends = gcc-libs
 	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libgcc
+	depends = libglvnd
 	depends = libraw
+	depends = libstdc++
 	depends = libtiff
 	depends = opencv
 	depends = qt6-base
 	depends = qt6-svg
 	depends = quazip-qt6
-	optdepends = qt6-imageformats: support additional image formats
 	optdepends = kimageformats: support QOI (Quite OK Image Format)
-	source = git+https://github.com/nomacs/nomacs.git#tag=3.21.1
-	b2sums = beb4af1e5a08104cf860f19f156962668ece3f7ec284e7c2d92761a500de26378cb3d5467ad23245b306150b077b61335e9833a17098eea0ee4fb09e48481820
+	optdepends = qt6-imageformats: support additional image formats
+	source = git+https://github.com/nomacs/nomacs.git#tag=3.23.3
+	b2sums = ef320f1a517a093f66155d5cb860f9828477e7e3dd2ac6abb70fca186e0d0204b4cf742831d5b443d39578b1ebb26906c6590872040690e8654584a67f56bf96
 
 pkgname = nomacs

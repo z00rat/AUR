@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 msg2 "copying eveything from ./repos to ./pkgs"
 rm -rv pkg/
 cp -vr repos/* pkgs
@@ -16,7 +17,7 @@ msg2 "adding ./repos"
 git add repos
 
 msg2 "adding some files"
-git add alreadyflaged.txt currently_tracking.md outofdate.txt status.md 
+git add currently_tracking.md outofdate.txt status.md 
 
 msg2 "git status:"
 git status

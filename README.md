@@ -4,9 +4,7 @@ In here all AUR packages that are either I **use** or I **maintain** or I **like
 
 ## about:
 
-#### need: trizen, pkgoutofdate, aur-out-of-date, msg2, tree, parallel
-
-#### run: `cp ./trizen.conf ~/.config/trizen/trizen.conf`
+#### need: pkgoutofdate, aur-out-of-date, tree, parallel
 
 #### add a `.env` file with
 ```bash
@@ -69,10 +67,6 @@ git diff . | delta --side-by-side
 ```sh
 ./outofdate.sh | tee outofdate.txt
 ```
-
-##### make sure trizen will not gonna get stuck
-
-##### flag packages or update your packages
 
 #### make list of packages you are tracking
 

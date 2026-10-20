@@ -7,10 +7,10 @@
 # Contributor: SanskritFritz (gmail)
 
 pkgname=rofi-git
-pkgver=1.7.9.1.r2.g4bcbe12c
+pkgver=2.0.0.r74.ga6baa2ae
 pkgrel=1
 pkgdesc='A window switcher, run dialog and dmenu replacement'
-arch=('x86_64')
+arch=('x86_64' 'aarch64')
 url='https://github.com/DaveDavenport/rofi/'
 license=('MIT')
 depends=(
@@ -22,7 +22,7 @@ depends=(
 	'glib2'
 	'glibc'
 	'hicolor-icon-theme'
-	'libjpeg'
+	'libjpeg-turbo'
 	'librsvg'
 	'libx11'
 	'libxcb'
@@ -32,6 +32,7 @@ depends=(
 	'libxkbcommon-x11'
 	'pango'
 	'startup-notification'
+	'wayland'
 	'xcb-imdkit'
 	'xcb-util'
 	'xcb-util-cursor'
@@ -41,8 +42,9 @@ depends=(
 )
 makedepends=('git' 'meson' 'wayland-protocols')
 checkdepends=('check')
-provides=("${pkgname/-git/}")
+provides=("${pkgname/-git/}" 'rofi-wayland')
 conflicts=("${pkgname/-git/}")
+replaces=('rofi-wayland')
 source=(
 	'git+https://github.com/DaveDavenport/rofi#branch=next'
 	'git+https://github.com/sardemff7/libgwater'

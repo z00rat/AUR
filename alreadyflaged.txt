@@ -1,6 +1,0 @@
-firefox-clearurls
-megacmd
-qogir-icon-theme
-qrcp-bin
-spicetify-themes-git
-tor-browser-bin

@@ -23,27 +23,23 @@
  - https://aur.archlinux.org/packages/aurvote-utils
  - https://aur.archlinux.org/packages/awesome-git
  - https://aur.archlinux.org/packages/awmtt
- - https://aur.archlinux.org/packages/aws-cli-v2
- - https://aur.archlinux.org/packages/bash-pipes
  - https://aur.archlinux.org/packages/bashmount
- - https://aur.archlinux.org/packages/bats
+ - https://aur.archlinux.org/packages/bash-pipes
+ - https://aur.archlinux.org/packages/betterdiscordctl-git
  - https://aur.archlinux.org/packages/betterdiscord-installer
  - https://aur.archlinux.org/packages/betterdiscord-installer-bin
- - https://aur.archlinux.org/packages/betterdiscordctl-git
  - https://aur.archlinux.org/packages/betterlockscreen
  - https://aur.archlinux.org/packages/bibata-cursor-theme
  - https://aur.archlinux.org/packages/bibata-cursor-theme-bin
  - https://aur.archlinux.org/packages/boot-to-windows
  - https://aur.archlinux.org/packages/boundary-bin
  - https://aur.archlinux.org/packages/boxes
- - https://aur.archlinux.org/packages/brave
  - https://aur.archlinux.org/packages/briar-desktop-bin
  - https://aur.archlinux.org/packages/broken-link-checker
  - https://aur.archlinux.org/packages/bubblejail
  - https://aur.archlinux.org/packages/bun-bin
  - https://aur.archlinux.org/packages/burpsuite
  - https://aur.archlinux.org/packages/candy-icons-git
- - https://aur.archlinux.org/packages/cava
  - https://aur.archlinux.org/packages/cbonsai
  - https://aur.archlinux.org/packages/ccache-ext
  - https://aur.archlinux.org/packages/check-broken-packages-pacman-hook-git
@@ -53,14 +49,11 @@
  - https://aur.archlinux.org/packages/code-server
  - https://aur.archlinux.org/packages/cointop
  - https://aur.archlinux.org/packages/cointop-bin
- - https://aur.archlinux.org/packages/cpu-x
- - https://aur.archlinux.org/packages/csslint
  - https://aur.archlinux.org/packages/ctjs-bin
  - https://aur.archlinux.org/packages/dasel-bin
  - https://aur.archlinux.org/packages/ddd
  - https://aur.archlinux.org/packages/debtap
  - https://aur.archlinux.org/packages/diceware
- - https://aur.archlinux.org/packages/discord-chat-exporter-cli
  - https://aur.archlinux.org/packages/discord-ptb
  - https://aur.archlinux.org/packages/docker-systemctl-replacement-git
  - https://aur.archlinux.org/packages/downgrade
@@ -89,11 +82,8 @@
  - https://aur.archlinux.org/packages/fontpreview
  - https://aur.archlinux.org/packages/fortune-mod-archlinux
  - https://aur.archlinux.org/packages/fsearch-git
- - https://aur.archlinux.org/packages/fswatch
  - https://aur.archlinux.org/packages/funny-manpages
  - https://aur.archlinux.org/packages/gallery-dl
- - https://aur.archlinux.org/packages/gconf-cleaner
- - https://aur.archlinux.org/packages/gconf-gtk2
  - https://aur.archlinux.org/packages/git-cola
  - https://aur.archlinux.org/packages/gitify-bin
  - https://aur.archlinux.org/packages/gitstatus
@@ -105,7 +95,6 @@
  - https://aur.archlinux.org/packages/gtrash-bin
  - https://aur.archlinux.org/packages/guiscrcpy
  - https://aur.archlinux.org/packages/heroku-cli-bin
- - https://aur.archlinux.org/packages/hibernator
  - https://aur.archlinux.org/packages/hollywood
  - https://aur.archlinux.org/packages/hw-probe
  - https://aur.archlinux.org/packages/hydroxide
@@ -118,15 +107,10 @@
  - https://aur.archlinux.org/packages/jmtpfs
  - https://aur.archlinux.org/packages/keeweb-desktop-bin
  - https://aur.archlinux.org/packages/kora-icon-theme
- - https://aur.archlinux.org/packages/lib32-jack
- - https://aur.archlinux.org/packages/libgbinder
- - https://aur.archlinux.org/packages/libglibutil
- - https://aur.archlinux.org/packages/librewolf-bin
  - https://aur.archlinux.org/packages/libsvg
  - https://aur.archlinux.org/packages/libsvg-cairo
  - https://aur.archlinux.org/packages/libuiohook
  - https://aur.archlinux.org/packages/libva-intel-driver-hybrid
- - https://aur.archlinux.org/packages/light-git
  - https://aur.archlinux.org/packages/localepurge
  - https://aur.archlinux.org/packages/localsend-bin
  - https://aur.archlinux.org/packages/logisim
@@ -140,7 +124,6 @@
  - https://aur.archlinux.org/packages/marktext-bin
  - https://aur.archlinux.org/packages/mawk
  - https://aur.archlinux.org/packages/megacmd
- - https://aur.archlinux.org/packages/megatools-bin
  - https://aur.archlinux.org/packages/mergerfs
  - https://aur.archlinux.org/packages/mergerfs-tools-git
  - https://aur.archlinux.org/packages/mkclean
@@ -168,7 +151,6 @@
  - https://aur.archlinux.org/packages/nomacs
  - https://aur.archlinux.org/packages/nordic-theme
  - https://aur.archlinux.org/packages/nordvpn-bin
- - https://aur.archlinux.org/packages/notion-app
  - https://aur.archlinux.org/packages/nyaa-bin
  - https://aur.archlinux.org/packages/obfs4proxy
  - https://aur.archlinux.org/packages/obs-plugin-input-overlay-bin
@@ -182,6 +164,7 @@
  - https://aur.archlinux.org/packages/p7zip-gui
  - https://aur.archlinux.org/packages/pacdiff-pacman-hook-git
  - https://aur.archlinux.org/packages/paclast
+ - https://aur.archlinux.org/packages/pacman4console
  - https://aur.archlinux.org/packages/pacman-boot-backup-hook
  - https://aur.archlinux.org/packages/pacman-cleanup-hook
  - https://aur.archlinux.org/packages/pacman-hook-list-systemd-units
@@ -189,7 +172,6 @@
  - https://aur.archlinux.org/packages/pacman-pstatus
  - https://aur.archlinux.org/packages/pacman-static
  - https://aur.archlinux.org/packages/pacman-systemd-inhibit
- - https://aur.archlinux.org/packages/pacman4console
  - https://aur.archlinux.org/packages/parse-torrent
  - https://aur.archlinux.org/packages/paru-bin
  - https://aur.archlinux.org/packages/passivedns-git
@@ -206,8 +188,9 @@
  - https://aur.archlinux.org/packages/play-with-mpv-git
  - https://aur.archlinux.org/packages/plymouth-theme-arch10
  - https://aur.archlinux.org/packages/pm2ml
- - https://aur.archlinux.org/packages/popcorntime-bin
- - https://aur.archlinux.org/packages/powerpill
+ - https://aur.archlinux.org/packages/python3-memoizedb
+ - https://aur.archlinux.org/packages/python3-xcgf
+ - https://aur.archlinux.org/packages/python3-xcpf
  - https://aur.archlinux.org/packages/python-auditok
  - https://aur.archlinux.org/packages/python-bandcamp-api
  - https://aur.archlinux.org/packages/python-dacite
@@ -215,31 +198,19 @@
  - https://aur.archlinux.org/packages/python-fangfrisch
  - https://aur.archlinux.org/packages/python-ffsubsync
  - https://aur.archlinux.org/packages/python-future-annotations
- - https://aur.archlinux.org/packages/python-gbinder
- - https://aur.archlinux.org/packages/python-gtts
  - https://aur.archlinux.org/packages/python-gtts-token
  - https://aur.archlinux.org/packages/python-itunespy
- - https://aur.archlinux.org/packages/python-jaconv
- - https://aur.archlinux.org/packages/python-polib
  - https://aur.archlinux.org/packages/python-pydes
- - https://aur.archlinux.org/packages/python-pykakasi
  - https://aur.archlinux.org/packages/python-pynput
  - https://aur.archlinux.org/packages/python-pysubs2
- - https://aur.archlinux.org/packages/python-pytube
  - https://aur.archlinux.org/packages/python-simber
  - https://aur.archlinux.org/packages/python-soundcloud-v2
- - https://aur.archlinux.org/packages/python-spotdl
  - https://aur.archlinux.org/packages/python-spotipy
- - https://aur.archlinux.org/packages/python-srt
  - https://aur.archlinux.org/packages/python-syncedlyrics
  - https://aur.archlinux.org/packages/python-torrequest
  - https://aur.archlinux.org/packages/python-uni-curses
  - https://aur.archlinux.org/packages/python-x256
  - https://aur.archlinux.org/packages/python-youtube-search-git
- - https://aur.archlinux.org/packages/python2-twodict-git
- - https://aur.archlinux.org/packages/python3-memoizedb
- - https://aur.archlinux.org/packages/python3-xcgf
- - https://aur.archlinux.org/packages/python3-xcpf
  - https://aur.archlinux.org/packages/qbittorrent-vuetorrent-bin
  - https://aur.archlinux.org/packages/qogir-icon-theme
  - https://aur.archlinux.org/packages/qrcp
@@ -251,7 +222,6 @@
  - https://aur.archlinux.org/packages/rclone-browser
  - https://aur.archlinux.org/packages/reboot-arch-btw
  - https://aur.archlinux.org/packages/rescached-git
- - https://aur.archlinux.org/packages/resvg
  - https://aur.archlinux.org/packages/retroshare
  - https://aur.archlinux.org/packages/robo3t-bin
  - https://aur.archlinux.org/packages/rofi-git
@@ -283,7 +253,6 @@
  - https://aur.archlinux.org/packages/systemd-cleanup-pacman-hook
  - https://aur.archlinux.org/packages/systemd-numlockontty
  - https://aur.archlinux.org/packages/sysz
- - https://aur.archlinux.org/packages/teams
  - https://aur.archlinux.org/packages/terser
  - https://aur.archlinux.org/packages/themix-export-spotify-git
  - https://aur.archlinux.org/packages/themix-full-git
@@ -326,11 +295,9 @@
  - https://aur.archlinux.org/packages/vanitygen-git
  - https://aur.archlinux.org/packages/ventoy-bin
  - https://aur.archlinux.org/packages/vesktop-bin
- - https://aur.archlinux.org/packages/vimix-cursors
  - https://aur.archlinux.org/packages/volctl
  - https://aur.archlinux.org/packages/vrms-arch
  - https://aur.archlinux.org/packages/vscodium-bin
- - https://aur.archlinux.org/packages/waydroid
  - https://aur.archlinux.org/packages/waydroid-image
  - https://aur.archlinux.org/packages/wd719x-firmware
  - https://aur.archlinux.org/packages/we10x-icon-theme-git
@@ -339,7 +306,6 @@
  - https://aur.archlinux.org/packages/webtorrent-desktop-bin
  - https://aur.archlinux.org/packages/webtty
  - https://aur.archlinux.org/packages/whitesur-icon-theme
- - https://aur.archlinux.org/packages/wttr
  - https://aur.archlinux.org/packages/x11docker
  - https://aur.archlinux.org/packages/xcursor-human
  - https://aur.archlinux.org/packages/xdg-ninja-git
@@ -348,12 +314,11 @@
  - https://aur.archlinux.org/packages/yay-bin
  - https://aur.archlinux.org/packages/ytmdl-git
  - https://aur.archlinux.org/packages/zen-browser-bin
- - https://aur.archlinux.org/packages/zen-browser-optimized-bin
  - https://aur.archlinux.org/packages/zoom
  - https://aur.archlinux.org/packages/zotify-git
  - https://aur.archlinux.org/packages/zsh-theme-powerlevel10k-git
  - https://aur.archlinux.org/packages/zuki-themes
 ---
 
-number of packages = 353.
+number of packages = 318.
 

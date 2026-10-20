@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 # https://stackoverflow.com/a/55938260
 
 for pkgname in "$@"; do

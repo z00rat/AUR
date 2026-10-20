@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 msg2 "generating sum for $1"
 echo ""
 pwd=$(pwd)

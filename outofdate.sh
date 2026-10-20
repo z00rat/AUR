@@ -1,10 +1,8 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 msg2 "checking for out-of-date packages"
 pwd=$(pwd)
 echo ""
-
-msg2 "listing already flaged packages"
-trizen -Su 2>&1 >/dev/null | grep "has been flagged" | awk '{print $2}' | tee alreadyflaged.txt
 
 msg2 "running pkgoutofdate"
 pkgoutofdate -d repos/ #--threads_num 1

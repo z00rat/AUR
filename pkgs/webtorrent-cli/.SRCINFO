@@ -1,15 +1,15 @@
 pkgbase = webtorrent-cli
 	pkgdesc = The streaming torrent client. For the command line.
-	pkgver = 5.1.3
+	pkgver = 6.0.1
 	pkgrel = 1
 	url = https://webtorrent.io
 	arch = any
 	license = MIT
 	makedepends = git
 	makedepends = npm
-	depends = nodejs
+	depends = nodejs>=20
 	provides = webtorrent
-	source = webtorrent-cli-5.1.3.tar.gz::https://github.com/webtorrent/webtorrent-cli/archive/v5.1.3.tar.gz
-	sha256sums = be0c9461085c847b077ae9559dc55ed484e962af5c5cfc2fbbe3f0072fad1289
+	source = webtorrent-cli-6.0.1.tar.gz::https://github.com/webtorrent/webtorrent-cli/archive/v6.0.1.tar.gz
+	sha512sums = bb957d5a4bf6a34f80920ba07802718105e7376e1bd05d411ecb69f392f56f24263277ca0cf4a0a11c3204f87eea29c02873f808602fc46a63ae9aceffdb166f
 
 pkgname = webtorrent-cli

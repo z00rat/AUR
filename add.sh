@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 for pkgname in "$@"; do
    msg2 "cloning AUR repo of '$pkgname'"
 

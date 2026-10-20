@@ -1,7 +1,7 @@
 # Maintainer: Mark Wagie <mark dot wagie at proton dot me>
 pkgname=tuifimanager
 _name=TUIFIManager
-pkgver=5.1.5
+pkgver=5.2.6
 pkgrel=1
 pkgdesc="A cross-platform terminal-based termux-oriented file manager"
 arch=('any')
@@ -10,6 +10,7 @@ license=('GPL-3.0-or-later')
 depends=(
   'pyside6'
   'python'
+  'python-pynput'
   'python-requests'
   'python-send2trash'
   'python-uni-curses'
@@ -22,7 +23,7 @@ makedepends=(
   'python-wheel'
 )
 source=("$_name-$pkgver.tar.gz::$url/archive/refs/tags/v.$pkgver.tar.gz")
-sha256sums=('5c162fcae89075a1e5bdbfa98be7cfc0e1eed686e0060730e8fd289cf95943ad')
+sha256sums=('6adbfbe6779fbfb62fe259f09273be4ba8aa1688f9e654066b39caf676d331db')
 
 build() {
   cd "$_name-v.$pkgver"

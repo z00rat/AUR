@@ -1,6 +1,6 @@
 pkgbase = kora-icon-theme
 	pkgdesc = SVG icon theme suitable for every desktop environment (dark and light versions, HiDPI support)
-	pkgver = 1.6.5
+	pkgver = 2.0.6
 	pkgrel = 1
 	url = https://github.com/bikass/kora
 	arch = any
@@ -15,7 +15,7 @@ pkgbase = kora-icon-theme
 	conflicts = korla-icon-theme
 	replaces = korla-icon-theme
 	options = !strip
-	source = https://github.com/bikass/kora/archive/v1.6.5.tar.gz
-	sha256sums = b486fc01be5b4fe28422b6a3a39ae0513085ae5845e8415bd7e8d42521d47476
+	source = https://github.com/bikass/kora/archive/v2.0.6.tar.gz
+	sha256sums = 159bdb7a09409a12e54a71136ec8889c51b0bf7c145c8b20e3509dc1e90089bd
 
 pkgname = kora-icon-theme

@@ -1,4 +1,5 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 /usr/bin/ls repos | sort >alreadytracked.txt
 msg2 "number of packags that are $(wc <alreadytracked.txt -l) tracked"
 

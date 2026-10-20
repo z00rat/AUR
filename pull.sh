@@ -1,25 +1,39 @@
-#!/bin/bash
-# msg2 "submodule status"
-# git submodule status
-# echo ""
-pwd=$(pwd)
+#!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 
-msg2 "pulling update for all remote repos..."
+set -o pipefail
+
+jobs=${AUR_PULL_JOBS:-2}
+if [[ ! $jobs =~ ^[1-9][0-9]*$ ]]; then
+    printf 'AUR_PULL_JOBS must be a positive integer, got: %s\n' "$jobs" >&2
+    exit 2
+fi
+
+msg2 "pulling update for all remote repos (jobs: $jobs)..."
 
 pull_one() {
-   #   cd repos/"$pkgname" || exit
-   pushd repos/"$1" >/dev/null || exit
+    local package=$1
+    local dir="repos/$package"
+    local output
 
-   git checkout master >/dev/null 2>/dev/null
-   git pull origin master:master | grep -v "Already up to date."
+    if ! output=$(git -C "$dir" checkout master 2>&1); then
+        printf '%s\n' "$output" >&2
+        msg2 "'$package' failed (could not checkout master)."
+        return 1
+    fi
 
-   #   cd "$pwd" || exit
-   popd >/dev/null || exit
-
-   msg2 "'$1' done."
+    if ! git -C "$dir" -c color.ui=always pull --ff-only origin master; then
+        msg2 "'$package' failed (pull failed)."
+        return 1
+    fi
+    msg2 "'$package' done."
 }
-export -f pull_one
+export -f msg2 pull_one
 
-/usr/bin/ls repos | parallel -P 8 pull_one {}
+if ! find repos -mindepth 1 -maxdepth 1 -type d -printf '%f\0' |
+    FORCE_COLOR=1 parallel -0 -P "$jobs" pull_one; then
+    msg2 "one or more repositories failed to update"
+    exit 1
+fi
 
-msg2 "done cloning."
+msg2 "all repositories updated."

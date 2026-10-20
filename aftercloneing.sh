@@ -1,4 +1,6 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
+set -e
 # https://gist.github.com/slavafomin/08670ec0c0e75b500edbaa5d43a5c93c
 
 msg2 "submodule status..."
@@ -6,7 +8,7 @@ git submodule status
 msg2 "submodule update --init"
 git submodule update --init
 msg2 "changing branch to master..."
-git submodule foreach -q --recursive "git checkout master)"
+git submodule foreach -q --recursive "git checkout master"
 msg2 "status.submoduleSummary = true"
 git config --global status.submoduleSummary true
 msg2 "submodule sync --recursive"
