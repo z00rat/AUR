@@ -1071,10 +1071,6 @@
 	path = repos/python-demjson3
 	url = ssh://aur@aur.archlinux.org/python-demjson3.git
 	branch = master
-[submodule "repos/python-polib"]
-	path = repos/python-polib
-	url = ssh://aur@aur.archlinux.org/python-polib.git
-	branch = master
 [submodule "repos/python-pykakasi"]
 	path = repos/python-pykakasi
 	url = ssh://aur@aur.archlinux.org/python-pykakasi.git
