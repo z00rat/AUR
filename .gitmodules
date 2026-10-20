@@ -231,10 +231,6 @@
 	path = repos/python-youtube-search-git
 	url = ssh://aur@aur.archlinux.org/python-youtube-search-git.git
 	branch = master
-[submodule "repos/python2-twodict-git"]
-	path = repos/python2-twodict-git
-	url = ssh://aur@aur.archlinux.org/python2-twodict-git.git
-	branch = master
 [submodule "repos/python3-memoizedb"]
 	path = repos/python3-memoizedb
 	url = ssh://aur@aur.archlinux.org/python3-memoizedb.git
