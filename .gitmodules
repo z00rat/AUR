@@ -879,10 +879,6 @@
 	path = repos/dragon-drop
 	url = ssh://aur@aur.archlinux.org/dragon-drop.git
 	branch = master
-[submodule "repos/hibernator"]
-	path = repos/hibernator
-	url = ssh://aur@aur.archlinux.org/hibernator.git
-	branch = master
 [submodule "repos/mkinitcpio-archlogo"]
 	path = repos/mkinitcpio-archlogo
 	url = ssh://aur@aur.archlinux.org/mkinitcpio-archlogo.git
