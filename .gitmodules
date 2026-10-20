@@ -1071,10 +1071,6 @@
 	path = repos/python-demjson3
 	url = ssh://aur@aur.archlinux.org/python-demjson3.git
 	branch = master
-[submodule "repos/python-pykakasi"]
-	path = repos/python-pykakasi
-	url = ssh://aur@aur.archlinux.org/python-pykakasi.git
-	branch = master
 [submodule "repos/python-soundcloud-v2"]
 	path = repos/python-soundcloud-v2
 	url = ssh://aur@aur.archlinux.org/python-soundcloud-v2.git
