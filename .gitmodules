@@ -207,10 +207,6 @@
 	path = repos/pm2ml
 	url = ssh://aur@aur.archlinux.org/pm2ml.git
 	branch = master
-[submodule "repos/powerpill"]
-	path = repos/powerpill
-	url = ssh://aur@aur.archlinux.org/powerpill.git
-	branch = master
 [submodule "repos/python-itunespy"]
 	path = repos/python-itunespy
 	url = ssh://aur@aur.archlinux.org/python-itunespy.git
